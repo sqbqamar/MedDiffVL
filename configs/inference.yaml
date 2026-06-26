@@ -1,0 +1,10 @@
+# Inference defaults.
+length: 256        # L
+block_len: 64      # B  (B < L => semi-autoregressive)
+steps: 256         # Z
+strategy: adaptive # adaptive | low_confidence
+# reliability gate thresholds (recalibrate on a validation split before deployment)
+gate:
+  alpha: 0.4
+  tau_hi: 0.78
+  tau_lo: 0.55

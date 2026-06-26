@@ -1,0 +1,9 @@
+# Stage 3: dataset-specific fine-tuning (VQA-RAD / SLAKE / PathVQA).
+stage: vqa
+dummy: false
+vocab_size: 126000
+hidden_dim: 4096
+batch_size: 8
+projector_lr: 2.0e-6
+lr: 2.0e-6
+# per-dataset epochs in the paper: VQA-RAD 2, SLAKE 10, PathVQA 7

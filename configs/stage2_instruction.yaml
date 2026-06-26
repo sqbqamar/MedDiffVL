@@ -1,0 +1,10 @@
+# Stage 2: end-to-end vision instruction tuning (projector + LM; vision frozen).
+stage: instruction
+dummy: false
+vocab_size: 126000
+hidden_dim: 4096
+n_samples: 60000           # 60K multi-turn instruction dialogues
+batch_size: 8
+projector_lr: 1.0e-5
+lr: 1.0e-5
+epochs: 4
