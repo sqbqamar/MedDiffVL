@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the MedDiffVL paper."
+title: "MedDiffVL: Trustworthy and Adaptive Diffusion-Based Biomedical Vision-Language Modeling"
+authors:
+  - family-names: "(author list withheld for blind review)"
+version: 0.1.0
+date-released: 2026-01-01
+license: Apache-2.0

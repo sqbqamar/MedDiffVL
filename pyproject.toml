@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meddiffvl"
+version = "0.1.0"
+description = "Trustworthy, adaptive masked-diffusion biomedical vision-language model"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = ["torch>=2.1", "numpy>=1.24", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+full = ["transformers>=4.44", "accelerate>=0.30", "pillow>=10.0"]
+dev = ["pytest>=7.0", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+include = ["meddiffvl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
